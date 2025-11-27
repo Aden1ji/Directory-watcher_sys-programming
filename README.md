@@ -1,53 +1,62 @@
 Directory Watcher – Bash Script
-Overview
 
-This project is a real time directory monitoring script built in Bash.
-It tracks and logs file system events such as:
 
-Creation of files
 
-Modification of files
 
-Deletion of files
 
-Moving or renaming of files
 
-The script uses the Linux utility inotifywait to continuously watch a selected directory and record all detected changes into a log file.
+A lightweight real time directory monitoring tool built using Bash and the Linux utility inotifywait.
+This script allows you to automatically detect and log:
 
-Requirements
+creation of files
 
-Before running the script, ensure the following are installed:
+modification of files
 
-Linux / WSL environment
+deletion of files
 
-inotify-tools package
+moving or renaming of files
 
-Install with:
+Perfect for automation, debugging, system monitoring, or learning low-level file system events. :tada:
+
+:gear: Requirements
+
+Linux or WSL environment
+
+inotify-tools installed
+
+Bash shell
+
+Install requirements with:
 
 sudo apt install inotify-tools
 
-How to Run the Script
+:open_file_folder: File Structure
+directory_watcher/
+├── directory_watcher.sh
+├── logfile.txt
+└── README.md
 
-Go to the project directory:
+:rocket: Quick Setup
+Create a folder (if needed)
+mkdir directory_watcher; cd directory_watcher
 
-cd ~/directory_watcher
-
-
-Make the script executable:
-
+Make the script executable
 chmod +x directory_watcher.sh
 
-
-Run the watcher:
-
+Run the watcher
 ./directory_watcher.sh <directory_to_watch> <log_file>
 
-Example
+Example:
 ./directory_watcher.sh ~/testfolder logfile.txt
 
-Testing
+:crystal_ball: Example Usage
 
-Open another terminal window and run:
+After running the watcher in Terminal 1:
+
+./directory_watcher.sh ~/testfolder logfile.txt
+
+
+Open a second terminal and run:
 
 cd ~/testfolder
 touch test1.txt
@@ -55,31 +64,33 @@ echo "hello" >> test1.txt
 rm test1.txt
 
 
-These actions will appear inside your logfile.txt as:
+Log output will look like:
 
-2025-11-26 18:29:11 CREATE test1.txt (/home/ayo/testfolder/)
-2025-11-26 18:29:11 MODIFY test1.txt (/home/ayo/testfolder/)
-2025-11-26 18:29:11 DELETE test1.txt (/home/ayo/testfolder/)
+2025-11-26 18:29:11 CREATE  test1.txt (/home/ayo/testfolder/)
+2025-11-26 18:29:11 MODIFY  test1.txt (/home/ayo/testfolder/)
+2025-11-26 18:29:11 DELETE  test1.txt (/home/ayo/testfolder/)
 
-Files Included
+:mortar_board: How It Works
 
-directory_watcher.sh — Main script
+The script uses:
 
-logfile.txt — Log output file
+inotifywait -m -r to continuously monitor a directory
 
-README.md — Project documentation
+event flags such as create, delete, modify, move
+
+a loop that captures timestamped events and appends them to a log file
+
+This provides an always running, real time file event tracking system.
 
 Notes
 
-The watcher runs continuously until stopped using Ctrl + C
+Stop the script anytime using Ctrl + C
 
-The log file grows gradually as activity happens
+The log file will grow as long as the script runs
 
-Make sure the directory exists before running the script
+Ensure the directory you want to watch exists
 
-Once you’re done pasting:
+License
 
-Press
-
-CTRL + O, Enter,
-then CTRL + X
+MIT License.
+Feel free to modify, improve, or extend this project.
