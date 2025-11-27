@@ -1,0 +1,28 @@
+2025-11-26 18:08:47 Action: CREATE File: testfile.txt Path: /home/ayo/testfolder/
+2025-11-26 18:08:47 Action: MODIFY File: testfile.txt Path: /home/ayo/testfolder/
+2025-11-26 18:10:41 Action: DELETE File: testfile.txt Path: /home/ayo/testfolder/
+2025-11-26 18:10:50 Action: CREATE File: testfile.txt Path: /home/ayo/testfolder/
+2025-11-26 18:10:50 Action: MODIFY File: testfile.txt Path: /home/ayo/testfolder/
+2025-11-26 18:10:51 Action: DELETE File: testfile.txt Path: /home/ayo/testfolder/
+2025-11-26 18:16:05 Action: CREATE File: test.txt Path: /home/ayo/testfolder/
+2025-11-26 18:16:05 Action: MODIFY File: test.txt Path: /home/ayo/testfolder/
+2025-11-26 18:16:05 Action: DELETE File: test.txt Path: /home/ayo/testfolder/
+2025-11-26 18:17:01 Action: CREATE File: test.txt Path: /home/ayo/testfolder/
+2025-11-26 18:17:01 Action: MODIFY File: test.txt Path: /home/ayo/testfolder/
+2025-11-26 18:17:01 Action: DELETE File: test.txt Path: /home/ayo/testfolder/
+2025-11-26 18:19:11  CREATE  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:19:11  MODIFY  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:19:11  DELETE  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:25:26  CREATE  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:25:26  MODIFY  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:25:26  DELETE  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:25:48  CREATE  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:25:48  MODIFY  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:27:22  CREATE  test1.txt  (/home/ayo/testfolder/)
+2025-11-26 18:27:22  MODIFY  test1.txt  (/home/ayo/testfolder/)
+2025-11-26 18:27:22  DELETE  test1.txt  (/home/ayo/testfolder/)
+2025-11-26 18:29:11  CREATE  test1.txt  (/home/ayo/testfolder/)
+2025-11-26 18:29:11  MODIFY  test1.txt  (/home/ayo/testfolder/)
+2025-11-26 18:29:11  DELETE  test1.txt  (/home/ayo/testfolder/)
+2025-11-26 18:32:39  MODIFY  a.txt  (/home/ayo/testfolder/)
+2025-11-26 18:32:48  DELETE  a.txt  (/home/ayo/testfolder/)
